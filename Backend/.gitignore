@@ -1,0 +1,16 @@
+# Python Virtual Environments & Cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Local Environment & Generated Outputs
+.env
+saved_transcription.txt
+
+# Audio & Large Model Files
+*.wav
+*.mp3
+*.zip
+*.pt
